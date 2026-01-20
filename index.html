@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Validação de Formulário</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+
+        .mensagem {
+            margin-top: 12px;
+            font-weight: bold;
+        }
+
+        .sucesso {
+            color: green;
+        }
+
+        .erro {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Validação de Números</h2>
+
+    <form id="form-validacao">
+        <label>
+            Campo A:
+            <input type="number" id="campoA" required>
+        </label>
+        <br><br>
+
+        <label>
+            Campo B:
+            <input type="number" id="campoB" required>
+        </label>
+        <br><br>
+
+        <button type="submit">Enviar</button>
+    </form>
+
+    <p id="mensagem" class="mensagem"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
